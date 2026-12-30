@@ -1,0 +1,17 @@
+sheet_name,column_position,column_name,non_empty_count,sample_value
+Sheet1,1,Rank by Name,169,1
+Sheet1,2,Fund Name,168,PB AIMAN SUKUK
+Sheet1,3,2016,168,0.0599
+Sheet1,4,2017,168,0.0471
+Sheet1,5,2018,168,0.0647
+Sheet1,6,2019,168,0.09
+Sheet1,7,2020,168,0.0606
+Sheet1,8,2021,168,-0.0072
+Sheet1,9,2022,168,0.0189
+Sheet1,10,2023,168,0.0776
+Sheet1,11,2024,168,0.0471
+Sheet1,12,2025,168,0.0558
+Sheet1,13,Unnamed: 12,0,
+Sheet1,14,Category,168,Bond
+Sheet1,15,Award winner,25,Yes
+Sheet1,16,N.D means no data,0,
